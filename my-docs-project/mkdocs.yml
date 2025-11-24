@@ -1,1 +1,8 @@
 site_name: My Docs
+
+nav:
+  - Головна: index.md
+  - Про проект: about.md
+  - Посібник:
+      - Встановлення: guide/installation.md
+      - Використання: guide/usage.md
